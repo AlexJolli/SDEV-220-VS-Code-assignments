@@ -1,0 +1,15 @@
+#Alex Jolliff
+#File name:Module lab 2
+#app will accept student names and GPA's and return if they are eligable for the deans list or honor roll
+
+last_name = input("Please enter the students last name or \"ZZZ\" to quit\n")
+while last_name != "ZZZ":
+    first_name = input("Please enter the students first name\n")
+    gpa = float(input("Please enter the gpa\n"))
+    if gpa >= 3.5:
+        print(f"{first_name} {last_name} has made the Deans List")
+    elif gpa >= 3.25:
+        print(f"{first_name} {last_name} has made the Honor Roll")
+    else:
+        print(f"{first_name} {last_name} did not make the Deans List or Honor Roll")
+    last_name = input("Please enter the students last name or \"ZZZ\" to quit\n")
